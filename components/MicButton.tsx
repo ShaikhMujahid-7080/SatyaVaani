@@ -1,0 +1,1 @@
+// Home / mic screen placeholder.

@@ -1,0 +1,1 @@
+// Tesseract.js wrapper placeholder.
