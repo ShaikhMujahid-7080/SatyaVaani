@@ -16,6 +16,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Manual entry interface (paste text / upload audio or video)
 - Screen OCR capture (desktop)
 - Noise, accent, mixed-language, and misheard-input handling
+- Updated Readme file & new Logo + Favicon 
 
 ## Known Issues
 - Fact Check not working

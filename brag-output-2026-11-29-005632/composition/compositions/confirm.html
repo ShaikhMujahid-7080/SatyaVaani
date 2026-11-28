@@ -1,0 +1,44 @@
+<template>
+  <style>
+    #root{position:absolute;inset:0;width:1920px;height:1080px;overflow:hidden;background:radial-gradient(circle at 75% 50%,rgba(19,136,8,.11),transparent 31%),linear-gradient(135deg,#eaf6e9 0%,#ffffff 55%,#fff8e7 100%);color:#0f172a;font-family:Inter,Arial,sans-serif}
+    #confirm-layout{position:absolute;inset:0;display:grid;grid-template-columns:430px 980px;gap:82px;align-items:center;justify-content:center;padding:100px}
+    #confirm-title{margin:0;font-size:70px;line-height:1.04;letter-spacing:-.04em;font-weight:800}
+    .app-card{position:relative;width:980px;min-height:690px;border:2px solid #e2e8f0;border-radius:42px;background:#fff;padding:46px 54px;box-shadow:0 28px 70px rgba(15,23,42,.11)}
+    .step{display:flex;align-items:center;gap:14px;margin-bottom:22px;color:#138808;font-size:31px;font-weight:700}
+    .step-number{display:grid;place-items:center;width:50px;height:50px;border-radius:50%;background:#ecfdf5;color:#138808;font-size:28px}
+    .question{font-size:40px;line-height:1.35;font-weight:700;letter-spacing:-.02em;color:#0f172a}
+    .choices{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:34px}
+    .choice{display:grid;place-items:center;min-height:80px;padding:16px;border-radius:22px;font-size:31px;font-weight:700;text-align:center}
+    .choice.yes{background:#138808;color:#fff;box-shadow:0 14px 28px rgba(19,136,8,.18)}
+    .choice.no{border:2px solid #e2e8f0;background:#fff;color:#334155}
+    .voice{margin-top:26px;text-align:center;color:#475569;font-size:29px;font-weight:600;text-decoration:underline;text-underline-offset:5px}
+    #confirm-pointer{position:absolute;left:940px;top:690px;width:52px;height:68px;filter:drop-shadow(0 5px 5px rgba(15,23,42,.28));pointer-events:none}
+  </style>
+  <div id="root" data-composition-id="confirm" data-width="1920" data-height="1080">
+    <div id="confirm-shell" class="clip" data-start="0" data-duration="3.5" data-track-index="0">
+      <div id="confirm-layout">
+        <h1 id="confirm-title">Sawaal<br>confirm karein</h1>
+        <div id="confirm-card" class="app-card">
+          <div class="step"><span class="step-number">2</span>Sawaal confirm karein</div>
+          <div id="confirm-question" class="question">Aap pooch rahe hain: Kya suraj paschim se ugta hai? Sahi?</div>
+          <div id="confirm-choices" class="choices"><div class="choice yes"><span id="confirm-yes">Haan, check karo</span></div><div class="choice no">Nahi, dobara bolo</div></div>
+          <div class="voice">Bolkar haan ya nahi kahiye</div>
+          <svg id="confirm-pointer" viewBox="0 0 52 68" aria-hidden="true"><path d="M5 3v48l13-12 10 22 9-4-10-22 18-1L5 3Z" fill="#0f172a" stroke="#fff" stroke-width="3" stroke-linejoin="round"/></svg>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#confirm-title", { opacity: 0, y: 18 }, { opacity: 1, y: 0, duration: 0.42, ease: "power4.out" }, 0.08);
+    tl.fromTo("#confirm-card", { opacity: 0, x: 20, scale: 0.99 }, { opacity: 1, x: 0, scale: 1, duration: 0.48, ease: "power3.out" }, 0.12);
+    tl.fromTo("#confirm-question", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.36, ease: "power3.out" }, 0.20);
+    tl.fromTo("#confirm-choices", { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.36, ease: "power3.out" }, 0.66);
+    tl.fromTo("#confirm-pointer", { opacity: 0, x: -95, y: 34, scale: 0.76 }, { opacity: 1, x: 0, y: 0, scale: 1, duration: 0.44, ease: "power3.out" }, 1.42);
+    tl.to("#confirm-pointer", { scale: 0.84, duration: 0.08, ease: "power2.out" }, 2.24);
+    tl.to("#confirm-pointer", { scale: 1, duration: 0.12, ease: "power2.out" }, 2.32);
+    tl.to("#confirm-yes", { scale: 1.035, duration: 0.14, ease: "power2.out" }, 2.24);
+    tl.to("#confirm-yes", { scale: 1, duration: 0.16, ease: "power2.out" }, 2.38);
+    window.__timelines["confirm"] = tl;
+  </script>
+</template>

@@ -1,0 +1,44 @@
+<template>
+  <style>
+    #root{position:absolute;inset:0;width:1920px;height:1080px;overflow:hidden;background:radial-gradient(circle at 76% 48%,rgba(19,136,8,.10),transparent 30%),linear-gradient(135deg,#eaf6e9 0%,#ffffff 55%,#fff8e7 100%);color:#0f172a;font-family:Inter,Arial,sans-serif}
+    #paste-layout{position:absolute;inset:0;display:grid;grid-template-columns:520px 900px;gap:90px;align-items:center;justify-content:center;padding:100px}
+    #paste-copy h2{font-size:72px;line-height:1.05;letter-spacing:-.04em;margin:0 0 26px;font-weight:800}
+    #paste-copy p{font-size:34px;line-height:1.42;color:#475569;margin:0}
+    .app-card{width:900px;min-height:700px;border:2px solid #e2e8f0;border-radius:42px;background:#fff;padding:42px;box-shadow:0 28px 70px rgba(15,23,42,.11)}
+    .brand-row{display:flex;align-items:center;gap:16px;margin-bottom:34px}
+    .brand-row img{width:64px;height:64px;border-radius:18px}
+    .brand-name{font-size:34px;font-weight:800}
+    .brand-tag{margin-top:2px;color:#64748b;font-size:27px}
+    .tabs{display:flex;gap:12px;margin-bottom:28px;padding:8px;border-radius:22px;background:#f1f5f9}
+    .tab{flex:1;text-align:center;padding:18px 14px;border-radius:16px;color:#475569;font-size:28px;font-weight:700}
+    .tab.active{background:#fff;color:#138808;box-shadow:0 4px 14px rgba(15,23,42,.08)}
+    label{display:block;margin-bottom:14px;font-size:31px;font-weight:700;color:#334155}
+    .field{height:190px;border:2px solid #e2e8f0;border-radius:24px;padding:26px;color:#0f172a;font-size:38px;line-height:1.35;background:#fff}
+    .field .claim{display:inline-block}
+    .check-button{display:flex;align-items:center;justify-content:center;gap:16px;height:78px;margin-top:24px;border-radius:22px;background:#138808;color:#fff;font-size:34px;font-weight:700;box-shadow:0 14px 28px rgba(19,136,8,.18)}
+    .arrow{font-size:38px}
+  </style>
+  <div id="root" data-composition-id="paste" data-width="1920" data-height="1080">
+    <div id="paste-shell" class="clip" data-start="0" data-duration="4" data-track-index="0">
+      <div id="paste-layout">
+        <div id="paste-copy"><h2 id="paste-title">Paste<br>message</h2></div>
+        <div id="paste-card" class="app-card">
+          <div class="brand-row"><img src="assets/images/satyavaani-icon-192.png" alt="SV" /><div><div class="brand-name">SatyaVaani</div></div></div>
+          <div class="tabs"><div class="tab active">Paste message</div><div class="tab">Upload audio/video</div></div>
+          <label>WhatsApp message ya daava paste karein</label>
+          <div class="field"><span id="paste-claim" class="claim">Kya suraj paschim se ugta hai?</span></div>
+          <div id="paste-button" class="check-button">Check this <span class="arrow">→</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#paste-title", { opacity: 0, y: 20, filter: "blur(6px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.45, ease: "power4.out" }, 0.10);
+    tl.fromTo("#paste-card", { opacity: 0, x: 24, scale: 0.99 }, { opacity: 1, x: 0, scale: 1, duration: 0.52, ease: "power3.out" }, 0.18);
+    tl.fromTo("#paste-claim", { opacity: 0 }, { opacity: 1, duration: 0.18, ease: "none" }, 1.05);
+    tl.fromTo("#paste-button", { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.34, ease: "power3.out" }, 1.50);
+    window.__timelines["paste"] = tl;
+  </script>
+</template>
+

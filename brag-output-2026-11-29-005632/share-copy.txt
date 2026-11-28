@@ -1,0 +1,3 @@
+SatyaVaani helps you pause before forwarding. Ask about a claim by voice or paste a WhatsApp message, confirm what you heard, and see a clear result. The current build is a prototype using sample data and placeholder sources.
+
+Explore: https://satya-vaani.vercel.app/

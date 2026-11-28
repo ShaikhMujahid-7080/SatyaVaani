@@ -1,0 +1,57 @@
+<template>
+  <style>
+    #root{position:absolute;inset:0;width:1920px;height:1080px;overflow:hidden;background:linear-gradient(135deg,#eaf6e9 0%,#ffffff 52%,#fff8e7 100%);color:#0f172a;font-family:Inter,Arial,sans-serif}
+    #result-halo{position:absolute;left:260px;top:120px;width:1400px;height:840px;display:grid;place-items:center;pointer-events:none}
+    #result-halo-core{width:100%;height:100%;border-radius:50%;background:radial-gradient(ellipse at center,rgba(19,136,8,.20) 0%,rgba(19,136,8,.08) 42%,rgba(19,136,8,0) 72%);opacity:.23}
+    #result-layout{position:absolute;inset:0;display:grid;place-items:center;padding:96px}
+    .app-card{position:relative;width:1280px;min-height:770px;border:2px solid #e2e8f0;border-radius:44px;background:rgba(255,255,255,.96);padding:40px 48px 34px;box-shadow:0 30px 76px rgba(15,23,42,.12)}
+    .brand-row{display:flex;align-items:center;gap:16px;margin-bottom:22px}
+    .brand-row img{width:64px;height:64px;border-radius:18px}
+    .brand-name{font-size:34px;font-weight:800}
+    .brand-tag{margin-top:2px;color:#64748b;font-size:27px}
+    .claim-box{border:2px solid #e2e8f0;border-radius:22px;background:#fff;padding:20px 24px;margin-bottom:20px}
+    .label{font-size:28px;color:#64748b;font-weight:700;letter-spacing:.02em}
+    .claim{margin-top:6px;font-size:35px;font-weight:600;line-height:1.25}
+    .status{display:flex;align-items:center;justify-content:center;gap:20px;padding:30px;color:#138808}
+    .spinner{width:48px;height:48px;border:6px solid #dcfce7;border-top-color:#138808;border-radius:50%}
+    .status-copy{font-size:32px;font-weight:700}
+    .verdict-box{display:grid;grid-template-columns:110px 1fr;gap:24px;align-items:start;border:2px solid #cbd5e1;border-radius:28px;background:#f1f5f9;padding:28px 32px}
+    .question-mark{display:grid;place-items:center;width:92px;height:92px;border-radius:50%;background:#fff;color:#334155;font-size:58px;font-weight:800}
+    .verdict-label{font-size:28px;color:#475569;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+    .verdict-title{margin-top:4px;font-size:42px;line-height:1.1;font-weight:800;color:#334155}
+    .reason{margin-top:16px;font-size:36px;line-height:1.35;font-weight:600;color:#0f172a}
+    .actions{display:flex;gap:14px;margin-top:22px}
+    .action{flex:1;text-align:center;padding:17px 12px;border:2px solid #cbd5e1;border-radius:16px;background:#fff;color:#334155;font-size:29px;font-weight:700}
+    .action.primary{background:#138808;border-color:#138808;color:#fff}
+    .prototype-note{margin-top:18px;text-align:center;color:#475569;font-size:30px;font-weight:600}
+  </style>
+  <div id="root" data-composition-id="verdict" data-width="1920" data-height="1080">
+    <div id="verdict-shell" class="clip" data-start="0" data-duration="7" data-track-index="0">
+      <div id="result-halo"><div id="result-halo-core"></div></div>
+      <div id="result-layout">
+        <div class="app-card">
+          <div class="brand-row"><img src="assets/images/satyavaani-icon-192.png" alt="SV" /><div><div class="brand-name">SatyaVaani</div></div></div>
+          <div class="claim-box"><div class="label">Aapka sawaal</div><div class="claim">Kya suraj paschim se ugta hai?</div></div>
+          <div id="result-verdict" class="verdict-box">
+            <div class="question-mark">?</div>
+            <div><div class="verdict-label">Jaanch ka nateeja</div><div class="verdict-title">Abhi pushti nahi</div><p class="reason">Abhi koi bharosemand source nahi mila. Ise aage forward na karein.</p><div class="actions"><div class="action">Aur batao</div><div class="action">Sach share karo</div><div class="action primary">Naya sawaal</div></div></div>
+          </div>
+          <div class="prototype-note">Sources prototype ke placeholder hain</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const RMS = [0.3851,0.3475,0.2918,0.2462,0.2493,0.2418,0.2515,0.3726,0.3111,0.3109,0.4065,0.6156,0.615,0.4714,0.2875,0.274,0.2745,0.2349,0.1918,0.3426,0.3708,0.3786,0.3866,0.3312,0.332,0.3298,0.3102,0.6511,0.6894,0.5253,0.3051,0.2962,0.3618,0.3154,0.3126,0.3209,0.2994,0.3068,0.2553,0.3159,0.3017,0.2862,0.2592,0.4564,0.6522,0.5586,0.423,0.2129,0.1989,0.2092,0.202,0.1753,0.4588,0.4142,0.3917,0.3375,0.3787,0.3498,0.3225,0.329,0.6719,0.6527,0.4767,0.2615,0.3431,0.3501,0.329,0.2968,0.2735,0.2605,0.2707,0.2703,0.3254,0.3655,0.2799,0.2921,0.5633,0.66,0.5452,0.3512,0.2863,0.3058,0.3011,0.2364,0.2757,0.3266,0.324,0.3029,0.2776,0.2733,0.2749,0.2562,0.4228,0.6863,0.6215,0.4387,0.319,0.3557,0.3552,0.3488,0.3087,0.3163,0.2602,0.271,0.2662,0.3298,0.2927,0.2654,0.2777,0.6676,0.6493,0.4791,0.3086,0.2272,0.2237,0.2302,0.225,0.2738,0.2569,0.2319,0.2332,0.3279,0.328,0.3059,0.281,0.5856,0.6894,0.5184,0.3376,0.2704,0.3073,0.29,0.2641,0.2387,0.2337,0.2187,0.2175,0.2345,0.3541,0.3091,0.3201,0.4343,0.6227,0.6273,0.4568,0.2726,0.2807,0.2895,0.2776,0.2529,0.3272,0.3522,0.3814,0.3804,0.3287,0.3632,0.436,0.3848,0.6681,0.7004,0.4647,0.3284,0.3367,0.3648,0.3631,0.3157,0.3551,0.3208,0.3041,0.2611,0.3105,0.3159,0.272,0.2616,0.5206,0.696,0.539,0.4401,0.2431,0.232,0.2385,0.2463,0.2556,0.5126,0.4999,0.466,0.4137,0.4004,0.3617,0.3543,0.3621,0.7332,0.613,0.4598,0.2355,0.3744,0.3815,0.3825,0.3875,0.4054,0.2967,0.2941,0.2591,0.4381,0.4126,0.3286,0.2192,0.5378,0.5139,0.4775];
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#result-verdict", { opacity: 1, y: 18, scale: 0.99, filter: "blur(5px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.44, ease: "power4.out" }, 0.12);
+    tl.set("#result-halo-core", { scale: 0.98, opacity: 0.23 }, 0);
+    for (let i = 0; i < RMS.length; i += 15) {
+      const level = RMS[i] || 0;
+      tl.to("#result-halo-core", { scale: 0.98 + level * 0.04, opacity: 0.23 + level * 0.12, duration: 0.5, ease: "sine.inOut" }, i / 30);
+    }
+    window.__timelines["verdict"] = tl;
+  </script>
+</template>
+
+

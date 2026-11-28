@@ -1,0 +1,28 @@
+<template>
+  <style>
+    #root{position:absolute;inset:0;width:1920px;height:1080px;overflow:hidden;background:radial-gradient(circle at 50% 48%,rgba(19,136,8,.13),transparent 35%),linear-gradient(135deg,#eaf6e9 0%,#ffffff 55%,#fff8e7 100%);color:#0f172a;font-family:Inter,Arial,sans-serif}
+    #outro-layout{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:100px}
+    #outro-mark{width:142px;height:142px;border-radius:34px;box-shadow:0 22px 44px rgba(19,136,8,.2)}
+    #outro-name{margin:24px 0 0;font-size:56px;font-weight:800;letter-spacing:-.04em}
+    #outro-tagline{margin:18px 0 0;max-width:1050px;font-size:58px;line-height:1.18;font-weight:700;letter-spacing:-.03em}
+    #outro-url{margin-top:26px;color:#475569;font-size:34px;font-weight:600}
+  </style>
+  <div id="root" data-composition-id="outro" data-width="1920" data-height="1080">
+    <div id="outro-shell" class="clip" data-start="0" data-duration="3" data-track-index="0">
+      <div id="outro-layout">
+        <img id="outro-mark" src="assets/images/satyavaani-icon-192.png" alt="SV" />
+        <div id="outro-name">SatyaVaani</div>
+        <div id="outro-tagline">Sach jaaniye, soch samajhkar share kijiye</div>
+        <div id="outro-url">satya-vaani.vercel.app</div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#outro-mark", { opacity: 1, scale: 0.88 }, { opacity: 1, scale: 1, duration: 0.48, ease: "back.out(1.1)" }, 0.12);
+    tl.fromTo("#outro-name", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.34, ease: "power3.out" }, 0.42);
+    tl.fromTo("#outro-tagline", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.44, ease: "power3.out" }, 0.58);
+    tl.fromTo("#outro-url", { opacity: 1 }, { opacity: 1, duration: 0.3, ease: "none" }, 0.12);
+    window.__timelines["outro"] = tl;
+  </script>
+</template>

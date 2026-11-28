@@ -1,0 +1,47 @@
+<template>
+  <style>
+    #root{position:absolute;inset:0;width:1920px;height:1080px;overflow:hidden;background:radial-gradient(circle at 77% 50%,rgba(19,136,8,.12),transparent 30%),linear-gradient(135deg,#eaf6e9 0%,#ffffff 55%,#fff8e7 100%);color:#0f172a;font-family:Inter,Arial,sans-serif}
+    #hook-frame{position:absolute;inset:0;display:grid;grid-template-columns:1fr 700px;gap:76px;align-items:center;padding:110px 150px}
+    #hook-copy{max-width:800px}
+    .eyebrow{display:inline-flex;align-items:center;gap:14px;border-radius:999px;background:rgba(255,255,255,.9);padding:14px 24px;color:#138808;font-size:30px;font-weight:700;box-shadow:0 8px 24px rgba(15,23,42,.06)}
+    .dot{width:15px;height:15px;border-radius:50%;background:#138808}
+    h1{margin:34px 0 0;font-size:82px;line-height:1.08;letter-spacing:-.045em;font-weight:800}
+    h1 span{color:#138808}
+    .app-card{height:830px;border:2px solid #e2e8f0;border-radius:44px;background:#fff;padding:32px;box-shadow:0 28px 70px rgba(15,23,42,.12)}
+    .brand-row{display:flex;align-items:center;gap:20px;margin-bottom:28px}
+    .brand-row img{width:74px;height:74px;border-radius:22px}
+    .brand-name{font-size:38px;font-weight:800;letter-spacing:-.03em}
+    .brand-tag{margin-top:4px;color:#64748b;font-size:28px;line-height:1.25}
+    .hero-card{height:620px;border-radius:34px;padding:30px 34px;text-align:center;background:linear-gradient(135deg,#eaf6e9 0%,#fff 56%,#fff8e7 100%)}
+    .hero-pill{display:inline-flex;align-items:center;gap:12px;border-radius:999px;background:rgba(255,255,255,.9);padding:12px 20px;color:#138808;font-size:27px;font-weight:700}
+    .hero-copy{margin:20px auto 0;max-width:510px;color:#475569;font-size:30px;line-height:1.4}
+    .mic{display:grid;place-items:center;width:190px;height:190px;margin:32px auto 18px;border-radius:50%;background:#138808;box-shadow:0 22px 44px rgba(19,136,8,.18)}
+    .mic svg{width:74px;height:74px}
+    .mic-label{font-size:31px;font-weight:700}
+    .mic-hint{margin-top:8px;color:#64748b;font-size:28px}
+  </style>
+  <div id="root" data-composition-id="hook" data-width="1920" data-height="1080">
+    <div id="hook-shell" class="clip" data-start="0" data-duration="2.5" data-track-index="0">
+      <div id="hook-frame">
+        <div id="hook-copy">
+          <h1 id="hook-headline">Suna hua har message,<br><span>pehle jaanchiye</span></h1>
+        </div>
+        <div id="hook-app" class="app-card">
+          <div class="brand-row"><img src="assets/images/satyavaani-icon-192.png" alt="SV" /><div><div class="brand-name">SatyaVaani</div></div></div>
+          <div class="hero-card">
+            <div id="hook-mic" class="mic"><svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><rect x="23" y="8" width="18" height="32" rx="9" stroke="white" stroke-width="4"/><path d="M15 31c0 10 7 18 17 18s17-8 17-18M32 49v9M23 58h18" stroke="white" stroke-width="4" stroke-linecap="round"/></svg></div>
+            <div class="mic-label">Bolkar poochhiye</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#hook-copy", { opacity: 1, y: 24, filter: "blur(8px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.48, ease: "power4.out" }, 0.12);
+    tl.fromTo("#hook-app", { opacity: 1, x: 22, scale: 0.985 }, { opacity: 1, x: 0, scale: 1, duration: 0.58, ease: "power3.out" }, 0.28);
+    tl.fromTo("#hook-mic", { opacity: 0, scale: 0.88 }, { opacity: 1, scale: 1, duration: 0.42, ease: "back.out(1.15)" }, 0.82);
+    window.__timelines["hook"] = tl;
+  </script>
+</template>
+

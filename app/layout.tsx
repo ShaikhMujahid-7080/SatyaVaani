@@ -4,6 +4,7 @@ import './globals.css';
 export const metadata: Metadata = {
   title: 'SatyaVaani',
   description: 'A voice-first fake news / misinformation checker for Indian smartphone users.',
+  icons: { icon: '/icons/favicon.svg', apple: '/icons/icon-192.png' },
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
@@ -21,3 +22,4 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
     </html>
   );
 }
+

@@ -1,6 +1,7 @@
 'use client';
 
 import { useCallback, useEffect, useRef, useState } from 'react';
+import Image from 'next/image';
 import ConfirmDialog from '@/components/ConfirmDialog';
 import HistoryList, { HISTORY_KEY, type HistoryEntry } from '@/components/HistoryList';
 import LanguageToggle from '@/components/LanguageToggle';
@@ -157,7 +158,7 @@ export default function Home() {
     <main className="min-h-screen bg-[#f7faf7] px-4 pb-12 pt-4 text-slate-900 sm:px-6 sm:pt-6">
       <div className="mx-auto max-w-2xl">
         <header className="mb-8 flex items-center justify-between">
-          <a href="#home" onClick={(event) => { event.preventDefault(); restart(); }} className="flex items-center gap-3" aria-label="SatyaVaani home"><span className="grid h-11 w-11 place-items-center rounded-2xl bg-[#138808] text-sm font-extrabold tracking-tight text-white shadow-sm">SV</span><span><span className="block text-lg font-extrabold tracking-tight">SatyaVaani</span><span className="block text-xs text-slate-500">Sach jaaniye, soch samajhkar share kijiye</span></span></a>
+          <a href="#home" onClick={(event) => { event.preventDefault(); restart(); }} className="flex items-center gap-3" aria-label="SatyaVaani home"><Image src="/brand/satyavaani-mark.svg" alt="" width={44} height={44} priority className="h-11 w-11 shrink-0 rounded-2xl shadow-sm" /><span><span className="block text-lg font-extrabold tracking-tight">SatyaVaani</span><span className="block text-xs text-slate-500">Sach jaaniye, soch samajhkar share kijiye</span></span></a>
           <LanguageToggle onChange={setLang} />
         </header>
         <section id="home" className="mb-6 overflow-hidden rounded-[2rem] bg-gradient-to-br from-[#eaf6e9] via-white to-[#fff8e7] px-5 py-8 text-center sm:px-10 sm:py-10">
@@ -184,3 +185,4 @@ export default function Home() {
     </main>
   );
 }
+

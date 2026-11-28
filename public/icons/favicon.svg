@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">SatyaVaani voice and fact-check mark</title>
+  <defs>
+    <linearGradient id="green" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#159b18"/>
+      <stop offset="1" stop-color="#087a16"/>
+    </linearGradient>
+    <linearGradient id="saffron" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffb347"/>
+      <stop offset="1" stop-color="#ff7a18"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="34" fill="url(#green)"/>
+  <circle cx="101" cy="27" r="17" fill="url(#saffron)" opacity=".96"/>
+  <circle cx="24" cy="102" r="23" fill="#ffffff" opacity=".07"/>
+  <path d="M28 31h65a13 13 0 0 1 13 13v34a13 13 0 0 1-13 13H59L40 106V91h-12a13 13 0 0 1-13-13V44a13 13 0 0 1 13-13Z" fill="#fff"/>
+  <path d="M40 59v8M51 51v24M62 56v14M73 47v32M84 56v14" fill="none" stroke="#138808" stroke-width="6" stroke-linecap="round"/>
+  <path d="M51 51v5M73 47v8" fill="none" stroke="#f28c28" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="94" cy="91" r="22" fill="#fff"/>
+  <circle cx="94" cy="91" r="17" fill="#087a16"/>
+  <path d="m86.5 91 5.1 5.2 10.1-11" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

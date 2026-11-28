@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="hi-Latn" data-resolution="landscape" data-composition-variables='[{"id":"color-ground","type":"color","label":"Background","default":"#f7faf7"},{"id":"color-ink","type":"color","label":"Text","default":"#0f172a"},{"id":"color-accent","type":"color","label":"Accent","default":"#138808"},{"id":"font-display","type":"string","label":"Font","default":"Inter"}]'>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=1920,height=1080" />
+    <style>
+      :root { --color-ground:#f7faf7; --color-ink:#0f172a; --color-accent:#138808; --font-display:Inter; }
+      * { box-sizing:border-box; }
+      html, body { margin:0; width:1920px; height:1080px; overflow:hidden; background:var(--color-ground); color:var(--color-ink); font-family:Inter,Arial,sans-serif; }
+      #root { position:absolute; inset:0; width:1920px; height:1080px; overflow:hidden; }
+      .scene-host { position:absolute; inset:0; width:1920px; height:1080px; }
+      audio { display:none; }
+    </style>
+      <script src="assets/gsap.min.js"></script>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="20" data-width="1920" data-height="1080">
+      <div id="hook" class="clip scene-host" data-composition-id="hook" data-composition-src="compositions/hook.html" data-start="0" data-duration="2.5" data-track-index="0" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="paste" class="clip scene-host" data-composition-id="paste" data-composition-src="compositions/paste.html" data-start="2.5" data-duration="4" data-track-index="0" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="confirm" class="clip scene-host" data-composition-id="confirm" data-composition-src="compositions/confirm.html" data-start="6.5" data-duration="3.5" data-track-index="0" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="verdict" class="clip scene-host" data-composition-id="verdict" data-composition-src="compositions/verdict.html" data-start="10" data-duration="7" data-track-index="0" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="outro" class="clip scene-host" data-composition-id="outro" data-composition-src="compositions/outro.html" data-start="17" data-duration="3" data-track-index="0" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <audio id="bg-music" class="clip" data-start="0" data-duration="20" data-track-index="10" data-volume="0.28" data-fade-in="0.5" data-fade-out="0.7" src="assets/music/happy-beats-business-moves-vol-12-by-ende-dot-app.mp3"></audio>
+      <audio id="confirm-click" class="clip" data-start="8.74" data-duration="0.06" data-track-index="11" data-volume="0.5" src="assets/sfx/ui/click2.ogg"></audio>
+      <audio id="result-soft" class="clip" data-start="10.93" data-duration="0.19" data-track-index="11" data-volume="0.45" src="assets/sfx/impact/impactSoft_medium_001.ogg"></audio>
+      <audio id="logo-soft" class="clip" data-start="17.47" data-duration="0.19" data-track-index="11" data-volume="0.4" src="assets/sfx/impact/impactSoft_medium_001.ogg"></audio>
+    </div>
+    <script>
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>
+
