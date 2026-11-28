@@ -1,1 +1,122 @@
-[]
+[
+  {
+    "id": "note-500-gps",
+    "keywords": ["500 note gps", "500 rupaye note gps", "नोट में gps", "नोट में chip", "नोट में जीपीएस", "नोट में जीपीएस चिप", "नोट के अंदर जीपीएस", "500 rupee note has chip", "500 note has a gps chip", "500 note has gps chip", "500 note contains a gps chip"],
+    "claimSummary": "₹500 notes contain a GPS or tracking chip / 500 के नोट में ट्रैकिंग चिप है",
+    "verdict": "false",
+    "reason": "₹500 के नोट में GPS या लोगों को ट्रैक करने वाली चिप नहीं होती।",
+    "sources": [{ "name": "PIB Fact Check (placeholder)", "date": "12 May 2024", "url": "https://pib.example/fact-check/500-note-gps" }]
+  },
+  {
+    "id": "free-laptop-scheme",
+    "keywords": ["free laptop scheme", "free laptop for all students", "muft laptop yojana", "sabhi students laptop", "फ्री लैपटॉप योजना", "मुफ्त लैपटॉप"],
+    "claimSummary": "A viral link offers free laptops to every student / सभी विद्यार्थियों को मुफ्त लैपटॉप",
+    "verdict": "false",
+    "reason": "सभी विद्यार्थियों को मुफ्त लैपटॉप देने वाली ऐसी सरकारी योजना का यह संदेश फर्जी है।",
+    "sources": [{ "name": "PIB Fact Check (placeholder)", "date": "16 February 2024", "url": "https://pib.example/fact-check/free-laptop-message" }]
+  },
+  {
+    "id": "whatsapp-cash-scheme",
+    "keywords": ["5000 rupees whatsapp", "5000 rupaye yojana", "whatsapp par form bharo", "whatsapp scheme link", "व्हाट्सऐप पर 5000 रुपये", "व्हाट्सएप योजना लिंक"],
+    "claimSummary": "A WhatsApp form promises ₹5,000 from the government / व्हाट्सऐप फॉर्म पर ₹5,000",
+    "verdict": "false",
+    "reason": "सिर्फ व्हाट्सऐप फॉर्म भरने पर ₹5,000 देने का दावा फर्जी है; निजी जानकारी साझा न करें।",
+    "sources": [{ "name": "PIB Fact Check (placeholder)", "date": "08 August 2024", "url": "https://pib.example/fact-check/whatsapp-cash-form" }]
+  },
+  {
+    "id": "vaccine-infertility",
+    "keywords": ["vaccine causes infertility", "vaccine infertility", "teeka banjh", "vaccine se baanjh", "टीका बांझ", "वैक्सीन से नपुंसकता"],
+    "claimSummary": "Vaccines cause infertility / टीका लगने से बांझपन होता है",
+    "verdict": "false",
+    "reason": "टीकों से बांझपन होने का दावा वैज्ञानिक सबूतों से समर्थित नहीं है।",
+    "sources": [{ "name": "BOOM (placeholder)", "date": "21 June 2023", "url": "https://boom.example/fact-check/vaccine-fertility-rumour" }]
+  },
+  {
+    "id": "antibiotics-dengue",
+    "keywords": ["antibiotics cure dengue", "dengue antibiotic", "dengue ka antibiotic", "डेंगू की एंटीबायोटिक", "डेंगू एंटीबायोटिक से ठीक"],
+    "claimSummary": "Antibiotics cure dengue / एंटीबायोटिक से डेंगू ठीक होता है",
+    "verdict": "false",
+    "reason": "डेंगू वायरस से होता है, इसलिए एंटीबायोटिक इसे ठीक नहीं करती; डॉक्टर से सलाह लें।",
+    "sources": [{ "name": "Factly (placeholder)", "date": "03 September 2024", "url": "https://factly.example/health/dengue-antibiotics" }]
+  },
+  {
+    "id": "boiled-water-safe",
+    "keywords": ["boil water makes it safe", "boiling water germs", "pani ubaal kar peena", "उबालकर पानी पीना", "पानी उबालने से कीटाणु"],
+    "claimSummary": "Boiling water can kill many disease-causing germs / पानी उबालने से कई कीटाणु मरते हैं",
+    "verdict": "true",
+    "reason": "पानी को अच्छी तरह उबालने से कई बीमारी फैलाने वाले कीटाणु मरते हैं; साफ बर्तन में रखें।",
+    "sources": [{ "name": "Factly (placeholder)", "date": "14 March 2024", "url": "https://factly.example/health/boiling-drinking-water" }]
+  },
+  {
+    "id": "chamoli-dam-video",
+    "keywords": ["chamoli dam broken video", "tapovan dam toot gaya", "rishiganga dam broke", "चमोली बांध टूट गया", "तपोवन बांध का वीडियो"],
+    "claimSummary": "A resurfaced 2021 flood video is said to show a new dam break / पुराना वीडियो नया बांध टूटना बताकर साझा",
+    "verdict": "misleading",
+    "reason": "यह वीडियो 2021 की चमोली आपदा का पुराना दृश्य है, हाल में बांध टूटने का सबूत नहीं।",
+    "sources": [{ "name": "Alt News (placeholder)", "date": "19 July 2024", "url": "https://altnews.example/fact-check/chamoli-old-video" }]
+  },
+  {
+    "id": "ten-rupee-coin",
+    "keywords": ["10 rupee coin banned", "10 rupaye ka sikka band", "दस रुपये का सिक्का बंद", "10 rupee coin not valid", "10 रुपये का सिक्का नहीं चलता"],
+    "claimSummary": "₹10 coins are no longer valid / ₹10 का सिक्का अब नहीं चलता",
+    "verdict": "false",
+    "reason": "₹10 के असली सिक्के वैध हैं; अफवाह के कारण दुकानदार उन्हें लेने से मना न करें।",
+    "sources": [{ "name": "PIB Fact Check (placeholder)", "date": "07 January 2024", "url": "https://pib.example/fact-check/10-rupee-coin" }]
+  },
+  {
+    "id": "gandhi-jayanti-holiday",
+    "keywords": ["gandhi jayanti national holiday", "2 october holiday india", "2 अक्टूबर छुट्टी", "गांधी जयंती राष्ट्रीय अवकाश", "gandhi jayanti chhutti"],
+    "claimSummary": "Gandhi Jayanti on 2 October is a national holiday / 2 अक्टूबर गांधी जयंती की छुट्टी",
+    "verdict": "true",
+    "reason": "2 अक्टूबर को गांधी जयंती के अवसर पर भारत में राष्ट्रीय अवकाश रहता है।",
+    "sources": [{ "name": "PIB Fact Check (placeholder)", "date": "02 October 2024", "url": "https://pib.example/fact-check/gandhi-jayanti-holiday" }]
+  },
+  {
+    "id": "hindi-national-language",
+    "keywords": ["hindi only national language", "hindi is national language", "भारत की एकमात्र राष्ट्रभाषा हिंदी", "हिंदी ही राष्ट्रीय भाषा", "only hindi official language"],
+    "claimSummary": "Hindi is India's only national language / हिंदी भारत की एकमात्र राष्ट्रभाषा है",
+    "verdict": "false",
+    "reason": "भारत के संविधान ने किसी भाषा को राष्ट्रभाषा घोषित नहीं किया है; हिंदी संघ की राजभाषा है।",
+    "sources": [{ "name": "Alt News (placeholder)", "date": "11 November 2023", "url": "https://altnews.example/fact-check/hindi-national-language" }]
+  },
+  {
+    "id": "covid-vaccine-dna",
+    "keywords": ["covid vaccine changes dna", "vaccine dna badalta", "टीका dna बदलता है", "वैक्सीन डीएनए बदलती है", "covid teeka dna"],
+    "claimSummary": "COVID vaccines change a person's DNA / कोविड टीका DNA बदलता है",
+    "verdict": "false",
+    "reason": "COVID टीका इंसान का DNA नहीं बदलता; यह शरीर की प्रतिरक्षा प्रतिक्रिया को प्रशिक्षित करता है।",
+    "sources": [{ "name": "BOOM (placeholder)", "date": "29 April 2022", "url": "https://boom.example/health/covid-vaccine-dna-claim" }]
+  },
+  {
+    "id": "lemon-water-heatstroke",
+    "keywords": ["lemon water cures heatstroke", "nimbu pani heatstroke cure", "नींबू पानी लू का इलाज", "लू नींबू पानी से ठीक", "heat stroke lemon"],
+    "claimSummary": "Lemon water alone cures heatstroke / नींबू पानी लू का इलाज है",
+    "verdict": "misleading",
+    "reason": "नींबू पानी लू का इलाज नहीं है; लू के लक्षण हों तो तुरंत ठंडी जगह जाएँ और चिकित्सा लें।",
+    "sources": [{ "name": "Factly (placeholder)", "date": "18 May 2024", "url": "https://factly.example/health/lemon-water-heatstroke" }]
+  },
+  {
+    "id": "viral-flood-video",
+    "keywords": ["punjab flood video ai", "punjab flood buffalo video", "पंजाब बाढ़ वीडियो भैंस", "बाढ़ का वीडियो ai", "flood video generated ai"],
+    "claimSummary": "A viral AI video is presented as real Punjab flood footage / AI वीडियो को पंजाब की असली बाढ़ बताया",
+    "verdict": "false",
+    "reason": "वायरल क्लिप AI से बनी थी और पंजाब की असली बाढ़ का दृश्य नहीं दिखाती।",
+    "sources": [{ "name": "Alt News (placeholder)", "date": "13 September 2025", "url": "https://altnews.example/fact-check/punjab-ai-flood-video" }]
+  },
+  {
+    "id": "unverified-bank-closure",
+    "keywords": ["all banks closed tomorrow", "kal sab bank band", "कल सभी बैंक बंद", "banks closed nationwide tomorrow", "कल बैंक छुट्टी पूरे भारत"],
+    "claimSummary": "A forward says every bank in India will close tomorrow / कल पूरे देश में बैंक बंद",
+    "verdict": "unverified",
+    "reason": "इस संदेश में तारीख और आधिकारिक सूचना नहीं है; अपने बैंक या RBI की छुट्टी सूची जाँचें।",
+    "sources": []
+  },
+  {
+    "id": "unverified-earthquake-warning",
+    "keywords": ["earthquake tonight india whatsapp", "aaj raat bhukamp", "आज रात भूकंप आएगा", "forward earthquake warning india", "व्हाट्सएप भूकंप चेतावनी"],
+    "claimSummary": "A forward predicts an earthquake in India tonight / व्हाट्सऐप संदेश आज रात भूकंप की भविष्यवाणी",
+    "verdict": "unverified",
+    "reason": "भूकंप का सटीक समय बताने वाले इस वायरल संदेश का भरोसेमंद प्रमाण नहीं मिला।",
+    "sources": []
+  }
+]
